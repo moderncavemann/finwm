@@ -1,0 +1,5 @@
+/data/
+/restore/
+*.part
+__pycache__/
+.DS_Store
