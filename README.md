@@ -25,10 +25,10 @@ python3 restore.py --verify-only --group raw.crypto_ethbtc --dest ./restore
 
 ## 数据范围
 
-- 原始数据与来源记录共 538 个文件，300.178 GB。
+- 原始数据与来源记录共 539 个文件，346.217 GB。
 - 派生回放输入共 136 个文件，1.595 GB。
-- 合计 674 个文件，301,773,439,568 字节，分为 237 个附件。
-- Hyperliquid L4 的 BTC 拒单归档早期只收到约 28.85 / 46.04 GB。此版本清单未计入残件。
+- 合计 675 个文件，347,812,085,800 字节，分为 268 个附件。
+- Hyperliquid L4 的 BTC 拒单归档已补齐并通过发布方 MD5 核对。归档中早期的下载凭证记录的是补齐前的快照。
 - alphat01–04 仅有公开元数据，实际 A 股逐笔文件来自 phields。Nasdaq BX 的七个开盘前缀文件按原实验保留，仅覆盖归档的开头，不能作完整 gzip 解压。
 - 忽略下载缓存、重复字节片段、日志、锁、运行脚本及本地可执行文件。
 
@@ -41,7 +41,7 @@ python3 restore.py --verify-only --group raw.crypto_ethbtc --dest ./restore
 | `raw.equity_nasdaq_bx_open15` | 7 | 0.3901 | 1 |
 | `raw.equity_nasdaq_main_202512` | 16 | 87.5942 | 62 |
 | `raw.fi2010` | 3 | 1.8644 | 2 |
-| `raw.hyperliquid_l4` | 22 | 149.4214 | 106 |
+| `raw.hyperliquid_l4` | 23 | 195.4600 | 137 |
 | `raw.lobster_samples` | 42 | 0.1210 | 1 |
 | `raw.tardis` | 12 | 0.1267 | 1 |
 | `raw.truefx` | 64 | 0.6461 | 1 |

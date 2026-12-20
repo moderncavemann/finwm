@@ -713,6 +713,161 @@
       "sha256": "e3ab559ade5aac75443a9fa57e4608b1ca92bb2fa57084b1b487247448317e45"
     },
     {
+      "name": "raw.hyperliquid_l4.btc_rejected_202512.tar.xz.part0001",
+      "bytes": 1500000000,
+      "sha256": "163e4854f192708bc9220e4239df59dc29213c8906948e877dbd55db6e53de38"
+    },
+    {
+      "name": "raw.hyperliquid_l4.btc_rejected_202512.tar.xz.part0002",
+      "bytes": 1500000000,
+      "sha256": "4c8881239a840ca3d86421490fefd63e1f49f5e0fbf17338500cf4d9ccdb4757"
+    },
+    {
+      "name": "raw.hyperliquid_l4.btc_rejected_202512.tar.xz.part0003",
+      "bytes": 1500000000,
+      "sha256": "0954f5844d2609c75a4dc0141fc4d15bd193b1c7bd3c89988dc085c319db5cd5"
+    },
+    {
+      "name": "raw.hyperliquid_l4.btc_rejected_202512.tar.xz.part0004",
+      "bytes": 1500000000,
+      "sha256": "4ab76ce6c494034cb0949260f8638de74d194ad0d268c94bdb6bda63035c9744"
+    },
+    {
+      "name": "raw.hyperliquid_l4.btc_rejected_202512.tar.xz.part0005",
+      "bytes": 1500000000,
+      "sha256": "b4a91d3f8e77760db164c358fe48a256a5ceeb2d591f9a857c5f12cea1e3f727"
+    },
+    {
+      "name": "raw.hyperliquid_l4.btc_rejected_202512.tar.xz.part0006",
+      "bytes": 1500000000,
+      "sha256": "11ef2f0f9e09a6d79585ee23a1d569c0903d40d787bcfc2c1d8e4e9916494e84"
+    },
+    {
+      "name": "raw.hyperliquid_l4.btc_rejected_202512.tar.xz.part0007",
+      "bytes": 1500000000,
+      "sha256": "916e2c30e36f4e4a0b8274d243ddc7041fa21d814fe4bbc7b0cc903ab840f817"
+    },
+    {
+      "name": "raw.hyperliquid_l4.btc_rejected_202512.tar.xz.part0008",
+      "bytes": 1500000000,
+      "sha256": "0f3e2238d7913979165b765e22b8657db32a1d5b13ed84a8ef94f13d86f6df95"
+    },
+    {
+      "name": "raw.hyperliquid_l4.btc_rejected_202512.tar.xz.part0009",
+      "bytes": 1500000000,
+      "sha256": "45c51fa7c3b0b5d088c7affaad5d5cdde38f7a19edc9c15a6a4c91dbe2a6ae8e"
+    },
+    {
+      "name": "raw.hyperliquid_l4.btc_rejected_202512.tar.xz.part0010",
+      "bytes": 1500000000,
+      "sha256": "67200f3d0652583defe72f8ad85c8882ce9527b885da8eea925c77c822a04a8e"
+    },
+    {
+      "name": "raw.hyperliquid_l4.btc_rejected_202512.tar.xz.part0011",
+      "bytes": 1500000000,
+      "sha256": "e171e810f6b804ccd2eb8ce737c858e6ea0d7df292d2183d6b58dfac808f6751"
+    },
+    {
+      "name": "raw.hyperliquid_l4.btc_rejected_202512.tar.xz.part0012",
+      "bytes": 1500000000,
+      "sha256": "05c78c0cc98b85a13f8d490e43420a89e14d6cc3109f2e484b119084c48105d8"
+    },
+    {
+      "name": "raw.hyperliquid_l4.btc_rejected_202512.tar.xz.part0013",
+      "bytes": 1500000000,
+      "sha256": "6f87dd36d932ab090e701c06f1ad30df681f5aee69d71c09b9ad410f8dd479dd"
+    },
+    {
+      "name": "raw.hyperliquid_l4.btc_rejected_202512.tar.xz.part0014",
+      "bytes": 1500000000,
+      "sha256": "e4b8084cc3d7e5757fbd106ffb43e4cb984e0e558c5f8474b31e3e6a644562d1"
+    },
+    {
+      "name": "raw.hyperliquid_l4.btc_rejected_202512.tar.xz.part0015",
+      "bytes": 1500000000,
+      "sha256": "c561bdbc19e7357af28b477264427517e417d5ad8a7ffc1f02e58f47856ff4d4"
+    },
+    {
+      "name": "raw.hyperliquid_l4.btc_rejected_202512.tar.xz.part0016",
+      "bytes": 1500000000,
+      "sha256": "df4a7d3fa0289a02f511f1d0f0ccb63fe7a8d901f3629d21ea95ee5fe20cabca"
+    },
+    {
+      "name": "raw.hyperliquid_l4.btc_rejected_202512.tar.xz.part0017",
+      "bytes": 1500000000,
+      "sha256": "33ef2bb36c9817140dedf34645aea0ce0531758b325d1623587f1c7c91a88407"
+    },
+    {
+      "name": "raw.hyperliquid_l4.btc_rejected_202512.tar.xz.part0018",
+      "bytes": 1500000000,
+      "sha256": "e982a106aaea2a6bd0ed40c53cb38b505e70350d3f50c8bcff4c19f8b55c4a9f"
+    },
+    {
+      "name": "raw.hyperliquid_l4.btc_rejected_202512.tar.xz.part0019",
+      "bytes": 1500000000,
+      "sha256": "1bbb9168c6b2f1521631449271ea86c878fb887eaa902a99402b528794db1178"
+    },
+    {
+      "name": "raw.hyperliquid_l4.btc_rejected_202512.tar.xz.part0020",
+      "bytes": 1500000000,
+      "sha256": "fd53ee4e1226cc9e5ccf6d547b5390bc95a35c3b623f20b17f6e8c42c9442361"
+    },
+    {
+      "name": "raw.hyperliquid_l4.btc_rejected_202512.tar.xz.part0021",
+      "bytes": 1500000000,
+      "sha256": "8a4dad55903fe86039531739cef05dda540038faa207c14e5c3da56374f8d775"
+    },
+    {
+      "name": "raw.hyperliquid_l4.btc_rejected_202512.tar.xz.part0022",
+      "bytes": 1500000000,
+      "sha256": "33d3e667a3738f50b7b6da6f048dec75eefcd4fe4036deee174ba77ed80b9e0b"
+    },
+    {
+      "name": "raw.hyperliquid_l4.btc_rejected_202512.tar.xz.part0023",
+      "bytes": 1500000000,
+      "sha256": "b34b669a939d271d709ab1086a7f39d2c8bd4f70a283a3535fa1d90f27f192b4"
+    },
+    {
+      "name": "raw.hyperliquid_l4.btc_rejected_202512.tar.xz.part0024",
+      "bytes": 1500000000,
+      "sha256": "08976ab595f74c0b583cfacae7981d28c5c10b51f38e60757d8f9e618252abb3"
+    },
+    {
+      "name": "raw.hyperliquid_l4.btc_rejected_202512.tar.xz.part0025",
+      "bytes": 1500000000,
+      "sha256": "227ebbd7a9503f346ffc767bf8e4fbdc53cd512d220ebfc4daebdbfca12cb5c4"
+    },
+    {
+      "name": "raw.hyperliquid_l4.btc_rejected_202512.tar.xz.part0026",
+      "bytes": 1500000000,
+      "sha256": "cc974784c0c0da3db130a792b82989647e32c7730a009ec063e89b3b371d9761"
+    },
+    {
+      "name": "raw.hyperliquid_l4.btc_rejected_202512.tar.xz.part0027",
+      "bytes": 1500000000,
+      "sha256": "1e1c4cce7e3e46d58a0bd31b5ac2656d3fd77aa58e8b8431b2b4977043602d78"
+    },
+    {
+      "name": "raw.hyperliquid_l4.btc_rejected_202512.tar.xz.part0028",
+      "bytes": 1500000000,
+      "sha256": "e820d7246aa52564db5f03d3b8066be35e011cacddb4100267ac0b9783ec2738"
+    },
+    {
+      "name": "raw.hyperliquid_l4.btc_rejected_202512.tar.xz.part0029",
+      "bytes": 1500000000,
+      "sha256": "3ead8234db94253a3bb6d00c032ade5b2ac730e03b8006ed175dfe78159ec812"
+    },
+    {
+      "name": "raw.hyperliquid_l4.btc_rejected_202512.tar.xz.part0030",
+      "bytes": 1500000000,
+      "sha256": "a3892fc9e2631294c0df1e44f886ab529d2ecf91170d755ed6a8f76b2c9c9c4f"
+    },
+    {
+      "name": "raw.hyperliquid_l4.btc_rejected_202512.tar.xz.part0031",
+      "bytes": 1038646232,
+      "sha256": "97ff7e5167ecdaa4cc7857539d0fe88470beb935a4474e11ede51a0064b171b4"
+    },
+    {
       "name": "raw.hyperliquid_l4.bundle01.tar",
       "bytes": 151070720,
       "sha256": "5e4a44760a81e0a30a4362fe29320a7efc241c05daf5a9dd3b478ec2879603a6"
@@ -6615,6 +6770,46 @@
         "raw.hyperliquid_l4.btc_orders_202512.tar.xz.part0011",
         "raw.hyperliquid_l4.btc_orders_202512.tar.xz.part0012",
         "raw.hyperliquid_l4.btc_orders_202512.tar.xz.part0013"
+      ]
+    },
+    {
+      "path": "data/raw/hyperliquid_l4/btc_rejected_202512.tar.xz",
+      "bytes": 46038646232,
+      "sha256": "887e5e033e9c3ad7f92e1a5a9fd61d2d40ae6c463c428b4807e8de24b39db2bc",
+      "group": "raw.hyperliquid_l4",
+      "kind": "parts",
+      "assets": [
+        "raw.hyperliquid_l4.btc_rejected_202512.tar.xz.part0001",
+        "raw.hyperliquid_l4.btc_rejected_202512.tar.xz.part0002",
+        "raw.hyperliquid_l4.btc_rejected_202512.tar.xz.part0003",
+        "raw.hyperliquid_l4.btc_rejected_202512.tar.xz.part0004",
+        "raw.hyperliquid_l4.btc_rejected_202512.tar.xz.part0005",
+        "raw.hyperliquid_l4.btc_rejected_202512.tar.xz.part0006",
+        "raw.hyperliquid_l4.btc_rejected_202512.tar.xz.part0007",
+        "raw.hyperliquid_l4.btc_rejected_202512.tar.xz.part0008",
+        "raw.hyperliquid_l4.btc_rejected_202512.tar.xz.part0009",
+        "raw.hyperliquid_l4.btc_rejected_202512.tar.xz.part0010",
+        "raw.hyperliquid_l4.btc_rejected_202512.tar.xz.part0011",
+        "raw.hyperliquid_l4.btc_rejected_202512.tar.xz.part0012",
+        "raw.hyperliquid_l4.btc_rejected_202512.tar.xz.part0013",
+        "raw.hyperliquid_l4.btc_rejected_202512.tar.xz.part0014",
+        "raw.hyperliquid_l4.btc_rejected_202512.tar.xz.part0015",
+        "raw.hyperliquid_l4.btc_rejected_202512.tar.xz.part0016",
+        "raw.hyperliquid_l4.btc_rejected_202512.tar.xz.part0017",
+        "raw.hyperliquid_l4.btc_rejected_202512.tar.xz.part0018",
+        "raw.hyperliquid_l4.btc_rejected_202512.tar.xz.part0019",
+        "raw.hyperliquid_l4.btc_rejected_202512.tar.xz.part0020",
+        "raw.hyperliquid_l4.btc_rejected_202512.tar.xz.part0021",
+        "raw.hyperliquid_l4.btc_rejected_202512.tar.xz.part0022",
+        "raw.hyperliquid_l4.btc_rejected_202512.tar.xz.part0023",
+        "raw.hyperliquid_l4.btc_rejected_202512.tar.xz.part0024",
+        "raw.hyperliquid_l4.btc_rejected_202512.tar.xz.part0025",
+        "raw.hyperliquid_l4.btc_rejected_202512.tar.xz.part0026",
+        "raw.hyperliquid_l4.btc_rejected_202512.tar.xz.part0027",
+        "raw.hyperliquid_l4.btc_rejected_202512.tar.xz.part0028",
+        "raw.hyperliquid_l4.btc_rejected_202512.tar.xz.part0029",
+        "raw.hyperliquid_l4.btc_rejected_202512.tar.xz.part0030",
+        "raw.hyperliquid_l4.btc_rejected_202512.tar.xz.part0031"
       ]
     },
     {
